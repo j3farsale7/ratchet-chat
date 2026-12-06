@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="70" y="28" font-size="17" font-weight="600" fill="#191919">Cost of decrypting a late message</text>
+<text x="70" y="48" font-size="12.5" fill="#666666">Time to decrypt when N earlier messages in the chain were never delivered (keys derived and stored)</text>
+<line x1="70" x2="570" y1="344" y2="344" stroke="#bdbdbd" stroke-width="1"/>
+<text x="62" y="348" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="70" x2="570" y1="288" y2="288" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="292" font-size="12" fill="#666666" text-anchor="end">30</text>
+<line x1="70" x2="570" y1="232" y2="232" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="236" font-size="12" fill="#666666" text-anchor="end">60</text>
+<line x1="70" x2="570" y1="176" y2="176" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="180" font-size="12" fill="#666666" text-anchor="end">90</text>
+<line x1="70" x2="570" y1="120" y2="120" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="124" font-size="12" fill="#666666" text-anchor="end">120</text>
+<line x1="70" x2="570" y1="64" y2="64" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="68" font-size="12" fill="#666666" text-anchor="end">150</text>
+<text x="70" y="364" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<text x="120" y="364" font-size="12" fill="#666666" text-anchor="middle">100</text>
+<text x="195" y="364" font-size="12" fill="#666666" text-anchor="middle">250</text>
+<text x="320" y="364" font-size="12" fill="#666666" text-anchor="middle">500</text>
+<text x="570" y="364" font-size="12" fill="#666666" text-anchor="middle">1k</text>
+<text x="320" y="388" font-size="12.5" fill="#666666" text-anchor="middle">Messages skipped (N)</text>
+<text transform="translate(18 204) rotate(-90)" font-size="12.5" fill="#666666" text-anchor="middle">Decrypt time (ms)</text>
+<path d="M70.0,343.6L75.0,341.9L95.0,334.4L120.0,323.7L195.0,292.8L320.0,236.4L570.0,114.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" />
+<circle cx="70.0" cy="343.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>decrypt: 0, 0.206</title></circle>
+<circle cx="75.0" cy="341.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>decrypt: 10, 1.121</title></circle>
+<circle cx="95.0" cy="334.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>decrypt: 50, 5.130</title></circle>
+<circle cx="120.0" cy="323.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>decrypt: 100, 10.874</title></circle>
+<circle cx="195.0" cy="292.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>decrypt: 250, 27.444</title></circle>
+<circle cx="320.0" cy="236.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>decrypt: 500, 57.645</title></circle>
+<circle cx="570.0" cy="114.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>decrypt: 1k, 122.711</title></circle>
+<text x="580" y="118.94000053334554" font-size="12.5" fill="#191919">122.7 ms at MAX_SKIP</text>
+</svg>

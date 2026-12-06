@@ -1,0 +1,19 @@
+{
+  "name": "ratchet-chat",
+  "version": "1.0.0",
+  "description": "End-to-end encrypted chat over WebSockets: X3DH key agreement and the Double Ratchet on WebCrypto, with a zero-dependency relay server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jaafar",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "demo": "node tools/demo.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "mutate": "node tools/mutate.mjs",
+    "bench": "node tools/bench.mjs",
+    "figures": "node tools/figures.mjs"
+  }
+}

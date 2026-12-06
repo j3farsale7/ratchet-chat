@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RatchetChat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="login" class="card">
+    <h1>RatchetChat</h1>
+    <p class="muted">End-to-end encrypted chat. Keys are generated in this browser and never leave it; the server only relays ciphertext.</p>
+    <form id="login-form">
+      <label for="username">Username</label>
+      <input id="username" autocomplete="off" pattern="[a-z0-9_]{3,20}" placeholder="alice" required>
+      <button type="submit">Connect</button>
+    </form>
+    <p class="muted small">Tip: open a second browser profile or a private window and log in as another user to chat with yourself.</p>
+    <p id="login-error" class="error" hidden></p>
+  </section>
+
+  <main id="app" hidden>
+    <aside id="sidebar">
+      <div class="me">Signed in as <strong id="me"></strong></div>
+      <h2>Users</h2>
+      <ul id="users"></ul>
+    </aside>
+
+    <section id="chat">
+      <header id="chat-header"><span id="peer-name" class="muted">Pick a user to start a conversation</span></header>
+      <div id="banner" class="banner" hidden></div>
+      <ol id="messages"></ol>
+      <form id="composer">
+        <input id="text" autocomplete="off" placeholder="Type a message" maxlength="4000" disabled>
+        <button type="submit" id="send" disabled>Send</button>
+      </form>
+    </section>
+
+    <aside id="inspector">
+      <h2>Protocol inspector</h2>
+      <h3>Safety number</h3>
+      <p id="safety" class="mono">none yet</p>
+      <p class="muted small">Compare this number with your contact over another channel. If it matches, nobody (including the server) has substituted keys.</p>
+      <h3>Ratchet state</h3>
+      <dl id="state"></dl>
+      <h3>Last envelope (what the server sees)</h3>
+      <pre id="envelope" class="mono small">none yet</pre>
+      <h3>Event log</h3>
+      <ol id="log" class="small"></ol>
+    </aside>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

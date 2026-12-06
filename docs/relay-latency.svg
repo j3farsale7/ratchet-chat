@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="70" y="28" font-size="17" font-weight="600" fill="#191919">End-to-end latency under load</text>
+<text x="70" y="48" font-size="12.5" fill="#666666">Encrypt, send, relay, receive, decrypt, measured per message while all pairs send at once</text>
+<line x1="70" x2="570" y1="344" y2="344" stroke="#bdbdbd" stroke-width="1"/>
+<text x="62" y="348" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="70" x2="570" y1="288" y2="288" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="292" font-size="12" fill="#666666" text-anchor="end">6</text>
+<line x1="70" x2="570" y1="232" y2="232" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="236" font-size="12" fill="#666666" text-anchor="end">12</text>
+<line x1="70" x2="570" y1="176" y2="176" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="180" font-size="12" fill="#666666" text-anchor="end">18</text>
+<line x1="70" x2="570" y1="120" y2="120" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="124" font-size="12" fill="#666666" text-anchor="end">24</text>
+<line x1="70" x2="570" y1="64" y2="64" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="68" font-size="12" fill="#666666" text-anchor="end">30</text>
+<text x="70" y="364" font-size="12" fill="#666666" text-anchor="middle">1</text>
+<text x="142.3176925217598" y="364" font-size="12" fill="#666666" text-anchor="middle">2</text>
+<text x="233.42721009309733" y="364" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<text x="338.2632969739506" y="364" font-size="12" fill="#666666" text-anchor="middle">8</text>
+<text x="451.6965842265753" y="364" font-size="12" fill="#666666" text-anchor="middle">16</text>
+<text x="570" y="364" font-size="12" fill="#666666" text-anchor="middle">32</text>
+<text x="320" y="388" font-size="12.5" fill="#666666" text-anchor="middle">Concurrent sender/receiver pairs (log scale)</text>
+<text transform="translate(18 204) rotate(-90)" font-size="12.5" fill="#666666" text-anchor="middle">Latency (ms)</text>
+<path d="M70.0,316.5L142.3,315.8L233.4,277.0L338.3,262.9L451.7,224.2L570.0,92.9" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" />
+<circle cx="70.0" cy="316.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>p95: 1, 2.945</title></circle>
+<circle cx="142.3" cy="315.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>p95: 2, 3.022</title></circle>
+<circle cx="233.4" cy="277.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>p95: 4, 7.177</title></circle>
+<circle cx="338.3" cy="262.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>p95: 8, 8.688</title></circle>
+<circle cx="451.7" cy="224.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>p95: 16, 12.839</title></circle>
+<circle cx="570.0" cy="92.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>p95: 32, 26.903</title></circle>
+<text x="580" y="96.90525866672397" font-size="12.5" fill="#191919">p95</text>
+<path d="M70.0,331.4L142.3,332.0L233.4,317.3L338.3,306.3L451.7,266.1L570.0,182.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" />
+<circle cx="70.0" cy="331.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>p50: 1, 1.349</title></circle>
+<circle cx="142.3" cy="332.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>p50: 2, 1.290</title></circle>
+<circle cx="233.4" cy="317.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>p50: 4, 2.862</title></circle>
+<circle cx="338.3" cy="306.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>p50: 8, 4.042</title></circle>
+<circle cx="451.7" cy="266.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>p50: 16, 8.342</title></circle>
+<circle cx="570.0" cy="182.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>p50: 32, 17.360</title></circle>
+<text x="580" y="185.97729066650695" font-size="12.5" fill="#191919">p50</text>
+</svg>

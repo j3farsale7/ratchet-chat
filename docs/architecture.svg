@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="900" height="470" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#666666"/></marker></defs>
+<text x="30" y="32" font-size="17" font-weight="600" fill="#191919">RatchetChat architecture</text>
+<text x="30" y="52" font-size="12.5" fill="#666666">Keys and plaintext exist only inside the two browsers. The relay stores public prekeys and forwards opaque envelopes.</text>
+<rect x="30" y="80" width="250" height="360" rx="12" fill="none" stroke="#257de0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="155" y="100" font-size="13" font-weight="600" fill="#257de0" text-anchor="middle">Browser (Alice)</text>
+<rect x="50" y="115" width="210" height="70" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="155" y="139" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">UI (public/app.js)</text>
+<text x="155" y="161" font-size="12" fill="#666666" text-anchor="middle">chat view, protocol inspector</text>
+<text x="155" y="178" font-size="12" fill="#666666" text-anchor="middle">textContent only, strict CSP</text>
+<rect x="50" y="200" width="210" height="92" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="155" y="224" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">Protocol (src/protocol)</text>
+<text x="155" y="246" font-size="12" fill="#666666" text-anchor="middle">X3DH key agreement</text>
+<text x="155" y="263" font-size="12" fill="#666666" text-anchor="middle">Double Ratchet sessions</text>
+<text x="155" y="280" font-size="12" fill="#666666" text-anchor="middle">padding, safety numbers</text>
+<rect x="50" y="307" width="210" height="56" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="155" y="331" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">WebCrypto</text>
+<text x="155" y="353" font-size="12" fill="#666666" text-anchor="middle">X25519 Ed25519 HKDF AES-GCM</text>
+<rect x="50" y="375" width="210" height="50" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="155" y="399" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">IndexedDB</text>
+<text x="155" y="421" font-size="12" fill="#666666" text-anchor="middle">non-extractable keys</text>
+<rect x="620" y="80" width="250" height="360" rx="12" fill="none" stroke="#257de0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="745" y="100" font-size="13" font-weight="600" fill="#257de0" text-anchor="middle">Browser (Bob)</text>
+<rect x="640" y="115" width="210" height="70" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="745" y="139" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">UI (public/app.js)</text>
+<text x="745" y="161" font-size="12" fill="#666666" text-anchor="middle">chat view, protocol inspector</text>
+<text x="745" y="178" font-size="12" fill="#666666" text-anchor="middle">textContent only, strict CSP</text>
+<rect x="640" y="200" width="210" height="92" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="745" y="224" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">Protocol (src/protocol)</text>
+<text x="745" y="246" font-size="12" fill="#666666" text-anchor="middle">X3DH key agreement</text>
+<text x="745" y="263" font-size="12" fill="#666666" text-anchor="middle">Double Ratchet sessions</text>
+<text x="745" y="280" font-size="12" fill="#666666" text-anchor="middle">padding, safety numbers</text>
+<rect x="640" y="307" width="210" height="56" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="745" y="331" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">WebCrypto</text>
+<text x="745" y="353" font-size="12" fill="#666666" text-anchor="middle">X25519 Ed25519 HKDF AES-GCM</text>
+<rect x="640" y="375" width="210" height="50" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="745" y="399" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">IndexedDB</text>
+<text x="745" y="421" font-size="12" fill="#666666" text-anchor="middle">non-extractable keys</text>
+<rect x="335" y="80" width="230" height="360" rx="12" fill="none" stroke="#f47230" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="450" y="100" font-size="13" font-weight="600" fill="#f47230" text-anchor="middle">Node.js server (untrusted)</text>
+<rect x="350" y="115" width="200" height="70" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="450" y="139" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">HTTP static files</text>
+<text x="450" y="161" font-size="12" fill="#666666" text-anchor="middle">client code, security headers</text>
+<text x="450" y="178" font-size="12" fill="#666666" text-anchor="middle">path traversal guard</text>
+<rect x="350" y="200" width="200" height="70" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="450" y="224" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">WebSocket (RFC 6455)</text>
+<text x="450" y="246" font-size="12" fill="#666666" text-anchor="middle">own implementation</text>
+<text x="450" y="263" font-size="12" fill="#666666" text-anchor="middle">framing, masking, limits</text>
+<rect x="350" y="285" width="200" height="140" rx="10" fill="#f4f6fa" stroke="#c9d1de"/>
+<text x="450" y="309" font-size="14" font-weight="600" fill="#191919" text-anchor="middle">Relay</text>
+<text x="450" y="331" font-size="12" fill="#666666" text-anchor="middle">login by Ed25519 challenge</text>
+<text x="450" y="348" font-size="12" fill="#666666" text-anchor="middle">name owned by first key</text>
+<text x="450" y="365" font-size="12" fill="#666666" text-anchor="middle">prekey bundle directory</text>
+<text x="450" y="382" font-size="12" fill="#666666" text-anchor="middle">one-time prekey hand-out</text>
+<text x="450" y="399" font-size="12" fill="#666666" text-anchor="middle">offline queue, rate limit</text>
+<text x="450" y="416" font-size="12" fill="#666666" text-anchor="middle">sender name from auth only</text>
+<line x1="260" y1="235" x2="350" y2="235" stroke="#666666" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="305" y="225" font-size="11.5" fill="#666666" text-anchor="middle">WebSocket</text>
+<line x1="640" y1="235" x2="550" y2="235" stroke="#666666" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="595" y="225" font-size="11.5" fill="#666666" text-anchor="middle">WebSocket</text>
+<text x="305" y="256" font-size="11.5" fill="#666666" text-anchor="middle">JSON</text><text x="595" y="256" font-size="11.5" fill="#666666" text-anchor="middle">JSON</text>
+<line x1="155" y1="185" x2="155" y2="200" stroke="#666666" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="155" y1="292" x2="155" y2="307" stroke="#666666" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="745" y1="185" x2="745" y2="200" stroke="#666666" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="745" y1="292" x2="745" y2="307" stroke="#666666" stroke-width="1.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+</svg>

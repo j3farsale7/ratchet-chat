@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="70" y="28" font-size="17" font-weight="600" fill="#191919">Relay throughput over real WebSockets (localhost)</text>
+<text x="70" y="48" font-size="12.5" fill="#666666">Encrypted messages delivered per second, all clients in one process with the server</text>
+<line x1="70" x2="690" y1="344" y2="344" stroke="#bdbdbd"/>
+<text x="62" y="348" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="70" x2="690" y1="288" y2="288" stroke="#e6e6e6"/>
+<text x="62" y="292" font-size="12" fill="#666666" text-anchor="end">800</text>
+<line x1="70" x2="690" y1="232" y2="232" stroke="#e6e6e6"/>
+<text x="62" y="236" font-size="12" fill="#666666" text-anchor="end">1.6k</text>
+<line x1="70" x2="690" y1="176" y2="176" stroke="#e6e6e6"/>
+<text x="62" y="180" font-size="12" fill="#666666" text-anchor="end">2.4k</text>
+<line x1="70" x2="690" y1="120" y2="120" stroke="#e6e6e6"/>
+<text x="62" y="124" font-size="12" fill="#666666" text-anchor="end">3.2k</text>
+<line x1="70" x2="690" y1="64" y2="64" stroke="#e6e6e6"/>
+<text x="62" y="68" font-size="12" fill="#666666" text-anchor="end">4k</text>
+<path d="M93.66666666666666,344V278.62380438797993Q93.66666666666666,274.62380438797993 97.66666666666666,274.62380438797993H145.66666666666666Q149.66666666666666,274.62380438797993 149.66666666666666,278.62380438797993V344Z" fill="#257de0"><title>1: 991</title></path>
+<text x="121.66666666666666" y="268.62380438797993" font-size="12" fill="#191919" text-anchor="middle">991</text>
+<text x="121.66666666666666" y="364" font-size="12" fill="#666666" text-anchor="middle">1</text>
+<path d="M197,344V197.01795236942985Q197,193.01795236942985 201,193.01795236942985H249Q253,193.01795236942985 253,197.01795236942985V344Z" fill="#257de0"><title>2: 2.2k</title></path>
+<text x="225" y="187.01795236942985" font-size="12" fill="#191919" text-anchor="middle">2.2k</text>
+<text x="225" y="364" font-size="12" fill="#666666" text-anchor="middle">2</text>
+<path d="M300.3333333333333,344V224.57402936318493Q300.3333333333333,220.57402936318493 304.3333333333333,220.57402936318493H352.3333333333333Q356.3333333333333,220.57402936318493 356.3333333333333,224.57402936318493V344Z" fill="#257de0"><title>4: 1.8k</title></path>
+<text x="328.3333333333333" y="214.57402936318493" font-size="12" fill="#191919" text-anchor="middle">1.8k</text>
+<text x="328.3333333333333" y="364" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<path d="M403.66666666666663,344V175.73201519776734Q403.66666666666663,171.73201519776734 407.66666666666663,171.73201519776734H455.66666666666663Q459.66666666666663,171.73201519776734 459.66666666666663,175.73201519776734V344Z" fill="#257de0"><title>8: 2.5k</title></path>
+<text x="431.66666666666663" y="165.73201519776734" font-size="12" fill="#191919" text-anchor="middle">2.5k</text>
+<text x="431.66666666666663" y="364" font-size="12" fill="#666666" text-anchor="middle">8</text>
+<path d="M507,344V155.13564915139432Q507,151.13564915139432 511,151.13564915139432H559Q563,151.13564915139432 563,155.13564915139432V344Z" fill="#257de0"><title>16: 2.8k</title></path>
+<text x="535" y="145.13564915139432" font-size="12" fill="#191919" text-anchor="middle">2.8k</text>
+<text x="535" y="364" font-size="12" fill="#666666" text-anchor="middle">16</text>
+<path d="M610.3333333333333,344V146.02095612830794Q610.3333333333333,142.02095612830794 614.3333333333333,142.02095612830794H662.3333333333333Q666.3333333333333,142.02095612830794 666.3333333333333,146.02095612830794V344Z" fill="#257de0"><title>32: 2.9k</title></path>
+<text x="638.3333333333333" y="136.02095612830794" font-size="12" fill="#191919" text-anchor="middle">2.9k</text>
+<text x="638.3333333333333" y="364" font-size="12" fill="#666666" text-anchor="middle">32</text>
+<text x="380" y="388" font-size="12.5" fill="#666666" text-anchor="middle">Concurrent sender/receiver pairs</text>
+<text transform="translate(18 204) rotate(-90)" font-size="12.5" fill="#666666" text-anchor="middle">Messages per second</text>
+</svg>

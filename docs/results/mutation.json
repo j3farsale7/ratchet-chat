@@ -1,0 +1,249 @@
+{
+  "killed": 27,
+  "total": 27,
+  "results": [
+    {
+      "id": "x3dh-skip-spk-verify",
+      "file": "src/protocol/x3dh.js",
+      "what": "Initiator skips the signed prekey signature check",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "X3DH: a forged signed prekey or swapped DH identity key is rejected",
+      "seconds": 3.678
+    },
+    {
+      "id": "x3dh-drop-dh4",
+      "file": "src/protocol/x3dh.js",
+      "what": "Initiator leaves the one-time prekey out of the key derivation",
+      "killed": true,
+      "failedTests": 20,
+      "firstFailure": "two users chat; the server never sees plaintext",
+      "seconds": 60.081
+    },
+    {
+      "id": "x3dh-ad-order",
+      "file": "src/protocol/x3dh.js",
+      "what": "Responder builds associated data in the wrong order",
+      "killed": true,
+      "failedTests": 22,
+      "firstFailure": "two users chat; the server never sees plaintext",
+      "seconds": 60.093
+    },
+    {
+      "id": "dr-reuse-chain-key",
+      "file": "src/protocol/ratchet.js",
+      "what": "Sending chain key is not advanced (message key reuse)",
+      "killed": true,
+      "failedTests": 10,
+      "firstFailure": "messages to an offline user are queued and decrypted after login",
+      "seconds": 60.115
+    },
+    {
+      "id": "dr-header-not-in-aad",
+      "file": "src/protocol/ratchet.js",
+      "what": "Message header is not authenticated",
+      "killed": true,
+      "failedTests": 5,
+      "firstFailure": "interop: JS initiator to Python responder and back",
+      "seconds": 0.888
+    },
+    {
+      "id": "dr-keep-skipped-key",
+      "file": "src/protocol/ratchet.js",
+      "what": "Skipped message key is not deleted after use (replay)",
+      "killed": true,
+      "failedTests": 4,
+      "firstFailure": "interop: random adversarial conversations, JS and Python (12 scenarios)",
+      "seconds": 0.983
+    },
+    {
+      "id": "dr-not-transactional",
+      "file": "src/protocol/ratchet.js",
+      "what": "Decrypt mutates session state before authentication",
+      "killed": true,
+      "failedTests": 3,
+      "firstFailure": "interop: random adversarial conversations, JS and Python (12 scenarios)",
+      "seconds": 0.94
+    },
+    {
+      "id": "dr-no-max-skip",
+      "file": "src/protocol/ratchet.js",
+      "what": "No bound on skipped message keys (DoS)",
+      "killed": true,
+      "failedTests": 3,
+      "firstFailure": "test/interop.test.js",
+      "seconds": 60.634
+    },
+    {
+      "id": "dr-pn-zero",
+      "file": "src/protocol/ratchet.js",
+      "what": "Previous chain length is not recorded on a ratchet step",
+      "killed": true,
+      "failedTests": 2,
+      "firstFailure": "interop: random adversarial conversations, JS and Python (12 scenarios)",
+      "seconds": 1.087
+    },
+    {
+      "id": "dr-mk-equals-next-ck",
+      "file": "src/protocol/ratchet.js",
+      "what": "Message key derived with the chain key constant (mk = next ck)",
+      "killed": true,
+      "failedTests": 3,
+      "firstFailure": "interop: JS initiator to Python responder and back",
+      "seconds": 4.203
+    },
+    {
+      "id": "dr-no-new-dh-key",
+      "file": "src/protocol/ratchet.js",
+      "what": "No fresh DH key pair on a ratchet step (no healing)",
+      "killed": true,
+      "failedTests": 10,
+      "firstFailure": "two users chat; the server never sees plaintext",
+      "seconds": 60.113
+    },
+    {
+      "id": "const-root-label",
+      "file": "src/protocol/constants.js",
+      "what": "Root KDF label differs from the specification",
+      "killed": true,
+      "failedTests": 3,
+      "firstFailure": "interop: JS initiator to Python responder and back",
+      "seconds": 3.684
+    },
+    {
+      "id": "pad-no-check",
+      "file": "src/protocol/padding.js",
+      "what": "Unpadding accepts malformed padding",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "unpad rejects bad padding",
+      "seconds": 4.988
+    },
+    {
+      "id": "session-keep-opk",
+      "file": "src/protocol/session.js",
+      "what": "One-time prekey is not deleted after use",
+      "killed": true,
+      "failedTests": 2,
+      "firstFailure": "interop: Python initiator to JS responder, with and without OPK",
+      "seconds": 2.594
+    },
+    {
+      "id": "session-no-pin-check",
+      "file": "src/protocol/session.js",
+      "what": "Incoming session ignores a changed identity key",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "identity pinning: a changed identity key for a known name is refused",
+      "seconds": 2.787
+    },
+    {
+      "id": "session-keep-prekey-header",
+      "file": "src/protocol/session.js",
+      "what": "X3DH header is never dropped after a reply",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "X3DH header is repeated until the first reply arrives, then dropped",
+      "seconds": 4.29
+    },
+    {
+      "id": "ws-no-unmask",
+      "file": "server/ws.js",
+      "what": "Server does not unmask client frames",
+      "killed": true,
+      "failedTests": 4,
+      "firstFailure": "test/e2e.test.js",
+      "seconds": 62.305
+    },
+    {
+      "id": "ws-len16-off-by-one",
+      "file": "server/ws.js",
+      "what": "Off-by-one in the 16-bit length encoding",
+      "killed": true,
+      "failedTests": 5,
+      "firstFailure": "two users chat; the server never sees plaintext",
+      "seconds": 61.486
+    },
+    {
+      "id": "ws-allow-unmasked",
+      "file": "server/ws.js",
+      "what": "Server accepts unmasked client frames",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "parser rejects protocol violations",
+      "seconds": 2.597
+    },
+    {
+      "id": "ws-no-utf8-check",
+      "file": "server/ws.js",
+      "what": "Text frames are not checked for valid UTF-8",
+      "killed": true,
+      "failedTests": 2,
+      "firstFailure": "server answers ping with pong and closes on invalid UTF-8",
+      "seconds": 60.676
+    },
+    {
+      "id": "relay-trust-from",
+      "file": "server/relay.js",
+      "what": "Relay uses the sender name supplied by the client",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "sender name is the authenticated one; client-supplied \"from\" is ignored",
+      "seconds": 2.789
+    },
+    {
+      "id": "relay-skip-auth",
+      "file": "server/relay.js",
+      "what": "Relay ignores a bad login signature",
+      "killed": true,
+      "failedTests": 2,
+      "firstFailure": "login proves possession of the identity key",
+      "seconds": 2.735
+    },
+    {
+      "id": "relay-allow-squat",
+      "file": "server/relay.js",
+      "what": "Relay lets a new key take over an existing name",
+      "killed": true,
+      "failedTests": 3,
+      "firstFailure": "impostor with the same name is refused; a relay-injected message is rejected by the client",
+      "seconds": 60.073
+    },
+    {
+      "id": "relay-reuse-opk",
+      "file": "server/relay.js",
+      "what": "Relay hands out the same one-time prekey repeatedly",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "fetch hands out each one-time prekey once, then falls back to none",
+      "seconds": 3.238
+    },
+    {
+      "id": "relay-skip-spk-verify",
+      "file": "server/relay.js",
+      "what": "Relay publishes bundles without checking the signature",
+      "killed": true,
+      "failedTests": 1,
+      "firstFailure": "publish checks the signed prekey and that the bundle belongs to the user",
+      "seconds": 3.308
+    },
+    {
+      "id": "http-path-traversal",
+      "file": "server/app.js",
+      "what": "Static file server allows path traversal",
+      "killed": true,
+      "failedTests": 2,
+      "firstFailure": "static files are served with security headers and no path traversal",
+      "seconds": 60.106
+    },
+    {
+      "id": "client-no-lock",
+      "file": "src/protocol/client.js",
+      "what": "Client does not serialise protocol operations",
+      "killed": true,
+      "failedTests": 2,
+      "firstFailure": "concurrent sends from one client are serialised correctly",
+      "seconds": 60.06
+    }
+  ]
+}
